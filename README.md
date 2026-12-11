@@ -83,7 +83,7 @@ Test year: May 2015 to May 2016. Service results are pooled across all replenish
 - Update s and Q monthly from the best forecast
 - Add variable lead times
 - Test a periodic review (order every R days) policy
-- Scale from 15 products to a full department
+- Scale from 40 products to a full department
 
 ## How to run
 
